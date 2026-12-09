@@ -3,7 +3,7 @@
 # mercurius-mcp-gemini-api
 
 An MCP server over stdio for Google's media models by a Gemini API key: images, speech, music, video, transcription,
-file analysis and background research agents. It is a module of [Mercurius](https://github.com/opencck/mercurius),
+file analysis and background research agents. It is a preinstalled MCP of [Mercurius](https://github.com/opencck/mercurius),
 built on [AMPHP](https://amphp.org). The server makes no requests to Google itself: each tool call is one run of the
 official [gemini-api CLI](https://github.com/google-gemini/gemini-api-cli) of a pinned version.
 

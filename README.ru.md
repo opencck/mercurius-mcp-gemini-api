@@ -3,7 +3,7 @@
 # mercurius-mcp-gemini-api
 
 MCP-сервер по stdio для медиа-моделей Google по ключу Gemini API: картинки, речь, музыка, видео, транскрипция,
-анализ файлов и фоновые исследовательские агенты. Это модуль [Меркурия](https://github.com/opencck/mercurius) на
+анализ файлов и фоновые исследовательские агенты. Это предустановленный MCP [Меркурия](https://github.com/opencck/mercurius) на
 [AMPHP](https://amphp.org). Сам сервер запросов к Google не делает: каждый вызов инструмента — один запуск
 официального клиента [gemini-api CLI](https://github.com/google-gemini/gemini-api-cli) закреплённой версии.
 

@@ -5,7 +5,7 @@
 # mercurius-mcp-gemini-api
 
 基于 stdio 的 MCP 服务器，通过 Gemini API 密钥使用 Google 的媒体模型：图像、语音、音乐、视频、转写、文件分析和后台研究代理。
-它是 [Mercurius](https://github.com/opencck/mercurius) 的一个模块，基于 [AMPHP](https://amphp.org) 构建。
+它是 [Mercurius](https://github.com/opencck/mercurius) 的一个预装 MCP，基于 [AMPHP](https://amphp.org) 构建。
 服务器本身不向 Google 发请求：每次工具调用都是对固定版本的官方
 [gemini-api CLI](https://github.com/google-gemini/gemini-api-cli) 的一次运行。
 
