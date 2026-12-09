@@ -16,12 +16,12 @@ subscription.
 |------|--------------|------|
 | `image` | Makes an image from a description, returns the file | not destructive |
 | `speech` | Speaks a text verbatim, returns a WAV file | not destructive |
-| `music` | Makes a piece of music, returns the file | none: the client asks its owner |
-| `video_start` | Starts making a video, returns the id of the operation | none: the client asks its owner |
+| `music` | Makes a piece of music, returns the file | none: the client asks the agent owner |
+| `video_start` | Starts making a video, returns the id of the operation | none: the client asks the agent owner |
 | `video_result` | Waits up to a minute for a started video, returns the file | read-only |
 | `transcribe` | Transcribes audio or video files into text | read-only |
 | `analyze` | Answers a question about files or a YouTube video | read-only |
-| `research_start` | Starts a background research agent (Deep Research), returns the id of the run | none: the client asks its owner |
+| `research_start` | Starts a background research agent (Deep Research), returns the id of the run | none: the client asks the agent owner |
 | `research_status` | Reads the state and the report of a run | read-only |
 | `models_list` | The models of the CLI's catalog with what each does and the tool that calls it (the contract of Mercurius) | read-only |
 
@@ -57,7 +57,7 @@ checks its sha256 and puts the binary into `vendor/gemini-api/`. On another syst
 | `GEMINI_API_KEY` | The key of the Gemini API (Google AI Studio). Without it the server starts and tells each call what is missing |
 | `GEMINI_API_BIN` | Another binary than the pinned one; several words are a command with its first arguments |
 | `GEMINI_API_TIMEOUT` | Seconds one run of the binary may take: 100 by default, 900 at most |
-| `GEMINI_API_PROXY` | The way out of the binary: a proxy address (`http://`, `socks5h://`) or the word `direct`. Empty: a proxy of the entry (below), else the door of a Mercurius installation `http://vless-proxy:8080` when it listens (it leads to the VLESS route of the installation or to its proxy), else directly |
+| `GEMINI_API_PROXY` | The way out of the binary: a proxy address (`http://`, `socks5h://`) or the word `direct`. Empty: a proxy of the entry (below), else the door of a Mercurius instance `http://vless-proxy:8080` when it listens (it leads to the VLESS route of the instance or to its proxy), else directly |
 | `HTTPS_PROXY`, `HTTP_PROXY`, `NO_PROXY` | A proxy of the entry, passed on to the binary |
 
 In Mercurius the server comes with the delivery; the key is a secret of the agent put into the entry of `.mcp.json`
