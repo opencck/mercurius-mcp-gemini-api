@@ -61,7 +61,8 @@ checks its sha256 and puts the binary into `vendor/gemini-api/`. On another syst
 | `HTTPS_PROXY`, `HTTP_PROXY`, `NO_PROXY` | A proxy of the entry, passed on to the binary |
 
 In Mercurius the server comes with the delivery; the key is a secret of the agent put into the entry of `.mcp.json`
-as `{GEMINI_API_KEY}`.
+as `{GEMINI_API_KEY}`. The entry is not written by hand: `mercurius.mcp.json` names the secret (`connect.env`), and
+the command `/gemini <key>` or `/mcp global: connect gemini-api` connects the server.
 
 ## Safety
 

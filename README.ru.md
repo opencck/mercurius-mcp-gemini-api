@@ -61,6 +61,8 @@ sha256 и кладёт бинарь в `vendor/gemini-api/`. На другой �
 | `HTTPS_PROXY`, `HTTP_PROXY`, `NO_PROXY` | Прокси записи, передаются бинарю |
 
 В Меркуриусе сервер идёт в поставке; ключ — секрет агента, подставленный в запись `.mcp.json` как `{GEMINI_API_KEY}`.
+Запись не пишут руками: `mercurius.mcp.json` называет секрет (`connect.env`), а подключает сервер команда
+`/gemini <ключ>` или `/mcp global: connect gemini-api`.
 
 ## Безопасность
 

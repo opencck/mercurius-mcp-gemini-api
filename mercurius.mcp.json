@@ -3,5 +3,8 @@
   "entry": {
     "command": "php",
     "args": ["${INSTALL_DIR}/bin/gemini-api-mcp"]
+  },
+  "connect": {
+    "env": { "GEMINI_API_KEY": "{GEMINI_API_KEY}" }
   }
 }

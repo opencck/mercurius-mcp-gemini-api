@@ -61,6 +61,8 @@ composer install --no-dev
 | `HTTPS_PROXY`、`HTTP_PROXY`、`NO_PROXY` | 条目中的代理，传递给二进制文件 |
 
 在 Mercurius 中，服务器随发行包提供；密钥是智能体的一个机密，以 `{GEMINI_API_KEY}` 的形式填入 `.mcp.json` 的条目。
+条目无需手写：`mercurius.mcp.json` 写明了该机密（`connect.env`），用命令 `/gemini <密钥>` 或
+`/mcp global: connect gemini-api` 即可连接服务器。
 
 ## 安全
 
