@@ -283,7 +283,12 @@ final class Server {
         return ['content' => [['type' => 'text', 'text' => sprintf('%d models', count($models))]], 'isError' => false, 'structuredContent' => ['models' => $models]];
     }
 
-    /** @return array{content: list<array<string, mixed>>, isError: bool} */
+    /**
+     * ref: references/gemini-api-cli/internal/cli/agent/status.go@3dcbb6e:L41-L51 (agent status) — the states of a run:
+     *      failed and cancelled fail; the others are pending or done, and the text of the run is its report
+     *
+     * @return array{content: list<array<string, mixed>>, isError: bool}
+     */
     private function status(string $dir, string $id): array {
         $result = $this->run($dir, ['agent', 'status', $id]);
         if ($result->exit !== 0) {
